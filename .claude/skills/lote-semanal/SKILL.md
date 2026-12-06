@@ -139,7 +139,7 @@ produto** (e apague a imagem órfã).
 ### Validação editorial obrigatória antes da aprovação
 
 - Todo artigo, inclusive tutorial, deve ter pelo menos um produto pertinente com foto visível no corpo, uma explicação de uso e botão de afiliado. Confirme que a imagem carrega na prévia e que o anúncio permite compra.
-- Use Mercado Livre e Amazon nos novos lotes. Inclua a oferta da Amazon com link de afiliado sempre que houver uma opção equivalente à venda. Achadinhos usam exclusivamente Mercado Livre.
+- Procure cada produto na Amazon e no Mercado Livre. Se a mesma versão estiver disponível para compra nas duas lojas, inclua os dois links de afiliado ao lado da recomendação, na ficha do produto e na tabela comparativa quando houver. Se só uma loja tiver a versão disponível ou o link de afiliado puder ser validado em apenas uma loja, use a oferta confirmada. Identifique separadamente alternativas com medidas, kits ou versões diferentes. Achadinhos usam exclusivamente Mercado Livre.
 - Conte pelo menos 3.000 palavras de texto editorial por artigo, excluindo código e marcação. Confira cada artigo na prévia antes de liberar o lote.
 
 Preencha os `[TODO]`s, gere os cartões OG (`npm run og`), rode `npm run build` para validar o

@@ -136,6 +136,12 @@ produto** (e apague a imagem órfã).
 
 ### Gate 3 — TEXTO (aprovação)
 
+### Validação editorial obrigatória antes da aprovação
+
+- Todo artigo, inclusive tutorial, deve ter pelo menos um produto pertinente com foto visível no corpo, uma explicação de uso e botão de afiliado. Confirme que a imagem carrega na prévia e que o anúncio permite compra.
+- Use Mercado Livre e Amazon nos novos lotes. Inclua a oferta da Amazon com link de afiliado sempre que houver uma opção equivalente à venda. Achadinhos usam exclusivamente Mercado Livre.
+- Conte pelo menos 3.000 palavras de texto editorial por artigo, excluindo código e marcação. Confira cada artigo na prévia antes de liberar o lote.
+
 Preencha os `[TODO]`s, gere os cartões OG (`npm run og`), rode `npm run build` para validar o
 schema, e **apresente ao usuário**. Mantenha `draft: true`. **Pare e espere aprovação.**
 
